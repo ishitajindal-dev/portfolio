@@ -1,101 +1,54 @@
 # Hi, I'm Ishita Jindal 👋
 
-### Software Development Engineer | React Native | ReactJS | Frontend & UI Engineer
+**Software Development Engineer | React Native | ReactJS | Frontend Engineering**
 
-I'm a frontend-focused Software Development Engineer with **3+ years of experience** building responsive web and cross-platform mobile applications.
-
-I specialize in turning designs into **pixel-perfect, reusable, production-ready interfaces** and connecting frontend applications with REST APIs.
-
-### 🧪 Additional Portfolio Project
-
-**[BiteCraft — Food Discovery](https://github.com/ishitajindal-dev/portfolio/tree/main/bitecraft)**
-
-A ReactJS + Vite recipe discovery app featuring live TheMealDB REST API search, category browsing, recipe details, random discovery, and saved favourites. See the project folder for setup instructions and source code.
-
-### 👩‍💻 About Me
+I build responsive web and cross-platform mobile experiences, with a focus on clean UI, reusable components, and reliable API integration.
 
 - 💼 Software Development Engineer at **Webority Technologies**
-- 📱 Building cross-platform applications with **React Native**
-- ⚛️ Working with **ReactJS & JavaScript**
-- 🎨 Strong background in **UI/UX and Figma-to-Code development**
-- 🔌 Experienced with **REST API integration**
-- 🚀 Experience with Android & iOS builds and production releases
-- 🧩 Focused on reusable components, responsive design, and frontend performance
-- 🤖 Exploring AI-assisted development with Claude Code, Cursor, GitHub Copilot, and ChatGPT
+- 📱 3+ years of experience across frontend and mobile application development
+- ⚛️ Focused on **React Native, ReactJS, and JavaScript**
+- 🎨 Comfortable translating Figma designs into responsive, production-ready interfaces
+- 🔌 Experienced with REST API integration and Android/iOS release workflows
+- 🌱 Interested in maintainable frontend architecture, performance, and thoughtful user experiences
 
-### 🛠️ Tech Stack
+## Tech stack
 
-**Frontend & Mobile**
+| Area | Technologies |
+|---|---|
+| Frontend & mobile | React Native, ReactJS, JavaScript, HTML5, CSS3 |
+| UI engineering | Responsive design, reusable components, Figma-to-code, design systems |
+| Integration | REST APIs, Fetch API |
+| Tools | Git, GitHub, VS Code, Figma |
+| Platforms | Android, iOS |
 
-- React Native
-- ReactJS
-- JavaScript
-- HTML5
-- CSS3
+## Featured project
 
-**UI/UX**
+### [BiteCraft — Recipe Discovery App](./bitecraft/)
 
-- Figma
-- Figma-to-Code
-- Responsive Design
-- Design Systems
-- Reusable Components
-- Pixel-Perfect UI
+A React + Vite recipe discovery application featuring live meal search, category browsing, recipe details, random discovery, and saved favourites.
 
-**APIs & Development**
+**Built with:** React 18 · JavaScript · Vite · CSS3 · TheMealDB REST API
 
-- REST APIs
-- API Integration
-- Frontend API Consumption
-- Performance Optimization
+- [View source code](./bitecraft/)
+- [Read setup instructions](./bitecraft/README.md)
 
-**Tools**
+## Selected professional experience
 
-- Git
-- GitHub
-- VS Code
-- Android
-- iOS
+My work has included frontend and mobile application development for projects such as **Food Me, Lumex, JindalX (RCM), and the Webority website**. This experience has involved responsive UI implementation, reusable components, API integration, and production-focused development.
 
-**AI-Assisted Development**
+*Some professional projects may be client or company work and are not represented as public repositories here.*
 
-- Claude Code
-- Cursor
-- GitHub Copilot
-- ChatGPT
-- Figma AI
+## Education
 
-### 🚀 Featured Projects
+- **MBA — Information Technology**, Dr. D. Y. Patil University (2024–2026)
+- **B.Tech — Computer Science Engineering**, Dr. APJ Abdul Kalam University (2023)
 
-#### 🍔 Food Me
+## Connect
 
-Cross-platform food application built with React Native, featuring responsive interfaces, REST API integration, and Android/iOS builds.
-
-#### 💻 Lumex
-
-Responsive frontend application with reusable components, API integration, and UI enhancements.
-
-#### 🏥 JindalX (RCM)
-
-Production frontend application focused on responsive UI, functionality, and API integration.
-
-#### 🌐 Webority Website
-
-Responsive website development using ReactJS, JavaScript, HTML5, and CSS3.
-
-### 🎓 Education
-
-**MBA – Information Technology**  
-Dr. D. Y. Patil University | 2024–2026
-
-**B.Tech – Computer Science Engineering**  
-Dr. APJ Abdul Kalam University | 2023
-
-### 📫 Connect With Me
-
-- 💼 LinkedIn: [linkedin.com/in/ishi22](https://linkedin.com/in/ishi22)
-- 📧 Email: [ishijindal22@gmail.com](mailto:ishijindal22@gmail.com)
+- **LinkedIn:** [linkedin.com/in/ishi22](https://linkedin.com/in/ishi22)
+- **Email:** [ishijindal22@gmail.com](mailto:ishijindal22@gmail.com)
+- **GitHub:** [@ishitajindal-dev](https://github.com/ishitajindal-dev)
 
 ---
 
-⭐ *I enjoy building clean, scalable interfaces and turning ideas and designs into production-ready applications.*
+*Thanks for visiting. I'm always interested in building useful products and improving the details that make software a pleasure to use.*
